@@ -1,0 +1,97 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Pirates of Penzance: Set design by Theo Henman</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4ECD8;--sage:#B9C4AE;--egg:#BCD5D3;--blue:#8C9BB0;--ink:#5A4636;--bg:var(--paper);--fg:var(--ink);--sky:#f8f4df}
+body.night{--bg:#222c40;--fg:#F4ECD8;--sky:#3b4a68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 'Libre Bodoni',Georgia,serif;transition:background 1s,color 1s}
+a{color:inherit;text-underline-offset:4px}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);display:flex;gap:1.2rem;padding:.6rem 1rem;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--blue);font-size:.9rem}
+button{font:inherit;color:var(--fg);background:none;border:1px solid;border-radius:2em;padding:.3em 1.1em;cursor:pointer}
+header{text-align:center;padding:2rem 1rem}h1{font-size:clamp(2.4rem,7vw,5rem);font-weight:400;line-height:1.05;margin:0}
+h2{font-weight:400;font-size:2.3rem;margin:0 0 1rem}h3{margin-bottom:0;font-weight:600}
+.book{perspective:1200px;max-width:900px;margin:1.5rem auto;aspect-ratio:8/5}
+.tilt{position:relative;height:100%;transform-style:preserve-3d;transition:transform .2s}
+.tilt svg{position:absolute;inset:0;width:100%;overflow:visible;transform:translateZ(calc(var(--z)*var(--d,14px)));transition:transform .3s}
+.swap{transform-box:view-box;transform-origin:400px 440px;transition:transform 1.2s cubic-bezier(.5,1.5,.5,1),opacity .8s}
+.chapel,.moon,.night .ship,.night .sun{opacity:0;transform:rotate(-70deg)}.night .chapel,.night .moon{opacity:1;transform:none}
+.sea{animation:bob 5s ease-in-out infinite alternate}@keyframes bob{from{translate:-12px 0}to{translate:12px 5px}}
+section{max-width:960px;margin:auto;padding:3.5rem 1.2rem;scroll-margin-top:3rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.8rem;align-items:start}
+img{max-width:100%;display:block;cursor:zoom-in;border-radius:3px}
+figure{margin:0}figcaption{font-style:italic;font-size:.9rem;margin-top:.4rem}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{text-align:left;padding:.55rem;border-bottom:1px solid var(--blue)}
+tr[data-act]{transition:opacity .5s}body:not(.night) tr[data-act="2"],body.night tr[data-act="1"]{opacity:.35}
+.sw{display:flex;flex-wrap:wrap;gap:.7rem}.sw button{flex:1 1 140px;border:0;border-radius:40%/50%;height:100px;color:#3b2d22}
+.a2,.night .a1{display:none}.night .a2{display:block}
+dialog{border:0;padding:0;max-width:95vw;background:none}dialog img{max-height:90vh;cursor:zoom-out}dialog::backdrop{background:#111a2bdd}
+#boat{position:fixed;bottom:4px;left:0;font-size:1.6rem;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><button id="turn">Turn the page to Act 2</button><a href="#overview">Brief</a><a href="#concept">Concept</a><a href="#inspiration">Inspiration</a><a href="#palette">Palette</a><a href="#pieces">Set pieces</a><a href="#plan">Ground plan</a><a href="#tour">Tour</a><a href="proposal.pdf" download>Download PDF</a></nav>
+<header><h1>The Pirates of Penzance</h1><p>A set design proposal by Theo Henman for Durham Opera Ensemble</p>
+<div class="book"><div class="tilt" id="tilt" role="img" aria-label="Layered paper model of the set"></div></div>
+<label>Pull the layers apart <input type="range" id="depth" min="0" max="90" value="14"></label></header>
+
+<section id="overview"><h2>A giant Victorian tunnel book</h2>
+<p>The audience looks through layers that mimic cut paper and give a sense of depth. A pale seascape in Act 1, referencing Victorian watercolour sketching, “page turns” at the interval into a ruined Gothic chapel by moonlight. The set stays soft and finely detailed so that the costumes provide the strong colour.</p>
+<div class="scroll"><table id="brief"></table></div></section>
+
+<section><h2>Themes and locations</h2><p>The opera is comical, whimsical and fun, but also touches on a centre of duty and honour as conflict arises.</p>
+<div class="cols"><div><h3>Act 1: rocky Cornish seashore</h3><p>Frederic leaves the pirates and meets Mabel. Sea, cliffs, ship and potentially a cave mouth. Open, bright and adventurous, drawn from Victorian watercolours and sketches.</p></div>
+<div><h3>Act 2: ruined chapel by moonlight</h3><p>The paradox, police, ambush and finale. Gothic arches, tombs and hiding places. Hushed, dark and secretive, drawn from Victorian Gothic architecture.</p></div></div></section>
+
+<section id="concept"><h2>Design concept</h2><div class="cols"><div><h3>Depth through flat layers</h3><p>A tunnel book creates space from a few cut sheets seen one behind another. The stage does the same: back wall, two portals, then the book cover. Construction stays flat, light and easy to transport.</p><h3>Turning the page</h3><p>The same features carry both acts, while set pieces swap to change location without rebuilding.</p></div><img src="img/layers.jpg" alt="Exploded drawing of the four layers"></div></section>
+
+<section id="inspiration"><h2>Inspiration</h2><div class="cols" id="insp"></div></section>
+
+<section><h2>Past professional productions</h2><p>A cut-out design like the 1980s production, with aspects of the 2025 Broadway ship, keeping an acting area suited to the AR.</p><div class="scroll"><table id="prod"></table></div></section>
+
+<section id="palette"><h2>Paint it as a printed page</h2><p>Thin matt washes move from cream to green on the proscenium and light to dark blue across the sea, with sepia outlines and two-tone details. <span id="copied" aria-live="polite">Select a colour to copy it.</span></p><div class="sw" id="sw"></div>
+<figure><img src="img/marks.jpg" alt="Cross-hatching, scalloped sea, curled clouds and deckled edge"><figcaption>Cross-hatched shading, scalloped sea, curled clouds, deckled cut edge</figcaption></figure></section>
+
+<section><h2>Visualisation</h2><img class="a1" src="img/act1.jpg" alt="Act 1 sketch"><img class="a2" src="img/act2.jpg" alt="Act 2 sketch"></section>
+
+<section id="pieces"><h2>The ship</h2><p>A well-designed bow gives the effect of the whole ship, while decking behind gives the Pirate King a place to stand. Proposed footprint 1.2 m long, with raised decking at 1 m. A large sail on a fly bar lets lighting create effects. In Act 2 the boat hinges into the Gothic chapel.</p>
+<h2>Sun and moon</h2><p>Two flat painted discs, 900 mm across, inspired by Victorian comics. In Durham they fly on separate bars. In Buxton each sits on a weighted pivot and swings like a pop-up pull tab.</p><div class="cols"><img src="img/faces.jpg" alt="Comic sun and moon"><img src="img/pivot.jpg" alt="Weighted pivot diagram"></div>
+<h2>Back wall</h2><p>An engraved panorama of the Cornish coast, shared by both acts: cream sky with curling clouds, rows of scalloped waves and a distant headland. Lighting takes it from day to night.</p><img src="img/back.jpg" alt="Back wall sketch"></section>
+
+<section><h2>Fly bars and legs</h2><p>Turn the page to see which bars are in play.</p><div class="scroll"><table id="fly"></table></div><div class="scroll"><table id="legs"></table></div></section>
+
+<section id="plan"><h2>Ground plan</h2><img class="a1" src="img/plan1.jpg" alt="Act 1 ground plan"><img class="a2" src="img/plan2.jpg" alt="Act 2 ground plan"></section>
+
+<section><h2>Generative render</h2><figure><img src="img/render.jpg" alt="AI-generated view of the set from the stalls"><figcaption>An AI-generated impression of Act 1</figcaption></figure></section>
+
+<section id="tour"><h2>On tour to Buxton</h2><p>The ship, foliage and chapel are modular and so transportable. The proscenium and headers can travel, but the sun and moon need adapting. The top headers are not viable because Buxton has no flys.</p><img src="img/harbour.jpg" alt="Engraving of ships in a harbour"></section>
+<dialog id="zoom"><img alt="Enlarged view"></dialog><div id="boat" aria-hidden="true">⛵</div>
+<script>
+const $=s=>document.querySelector(s);
+const table=(id,rows,attr)=>$(id).innerHTML=rows.map((r,i)=>`<tr ${attr?attr(r):''}>${r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')}</tr>`).join('');
+const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`, J=(h,t)=>`<a href="#${h}">${t}</a>`;
+table('#brief',[['The brief','This design offers'],[J('inspiration','Victorian comic and tunnel book style'),'Layered cut-outs, engraved linework, curling clouds and waves'],[J('palette','Paper, cream, pastel palette'),'Aged paper, Victorian sketching and watercolour'],[J('concept','False proscenium'),'“Book cover” frame with integrated drop bulbs and freestanding portal'],[J('pieces','A ship'),'Ship’s side in front of decking; sail and rigging on flys'],[J('pieces','Sun and moon on separate bars'),'Comic-faced flown pieces; pivot arms on tour'],[J('plan','Rocks and shrubbery'),'Interlocking pieces, like a pop-up book'],[J('tour','Transportable for tour'),'Key set pieces interlock and come apart']]);
+table('#prod',[['Production','Approach','Act change'],['New York 1879, London 1880','','Seashore to chapel'],[L('https://www.ibdb.com/broadway-production/the-pirates-of-penzance-4088','Joseph Papp, New York 1980–83'),'Toy-style cut-outs and pirate ship','Seashore to ruined chapel'],[L('https://operabritanniauk.wordpress.com/2015/05/11/sullivan-the-pirates-of-penzance-eno-9th-may-2015/','London Coliseum, from 2015'),'Large circular opening, geometric cut-outs','Sections slide open from ship to chapel'],[L('https://newyorktheater.me/2025/04/24/pirates-the-penzance-musical-broadway-review/','Pirates!, Broadway, 2025'),'Painted backdrop, moving cut-outs','Riverside dock to chapel'],['Sydney 2027','','']]);
+table('#fly',[['Bar','Carries','Detail','When'],[2,'Header 1','Scrolled clouds','Both'],[3,'Header 2','','Both'],[4,'','',''],[5,'Chapel','Rose windows or arches','Act 2'],[6,'Sun','Comic face and rays','Act 1'],[7,'Moon','Crescent and nightcap','Act 2'],[8,'Ship’s sail','','Act 1']],r=>`data-act="${String(r[3]).split('Act ')[1]||''}"`);
+table('#legs',[['Element','Design','On tour'],['False proscenium','Engraved book cover','Travels; top bolts to the side pieces'],['Header 1 and legs','Scalloped edges','Legs stand alone'],['Header 2 and legs','','Legs stand alone']]);
+$('#insp').innerHTML=[['peep','Paper peepshows','Nested cut frames and a deep central view.',L('https://www.vam.ac.uk/articles/paper-peepshows?sfnsn=mo','V&A: paper peepshows')],['toy','Toy theatres','Ornate proscenium, bold outlines and flat wings.',L('https://www.cooperhewitt.org/2016/11/12/a-miniature-playhouse/','Cooper Hewitt: a miniature playhouse')+'<br>'+L('https://collections.vam.ac.uk/item/O147882/toy-theatre-pollock-benjamin/?carousel-image=2011EN0086','V&A: Pollock’s toy theatre')],['map','Victorian watercolour','The pale palette of maps, sketches and seascapes.',''],['mount','The Cornish coast','Layered headlands, stacked waves and a castle-topped island recalling St Michael’s Mount.',''],['ruin','Gothic ruins','Pointed arches, broken walls and empty windows that frame the moon.',L('https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/description/','English Heritage: Whitby Abbey')],['act2','Stage cut-outs','Toy-theatre scenery, as in the 1981 Broadway production, informs the interlocking pieces.','']].map(([i,h,p,l])=>`<figure><img src="img/${i}.jpg" alt="${h}" loading="lazy"><h3>${h}</h3><p>${p}<br>${l}</p></figure>`).join('');
+for(const [n,c] of [['Aged paper','#F4ECD8'],['Washed sage','#B9C4AE'],['Duck egg','#BCD5D3'],['Moon blue','#8C9BB0'],['Sepia lime','#5A4636']]){const b=document.createElement('button');b.innerHTML=n+'<br>'+c;b.style.background=c;if(c=='#5A4636')b.style.color='#F4ECD8';b.onclick=()=>navigator.clipboard.writeText(c).then(()=>$('#copied').textContent=n+' copied.',()=>$('#copied').textContent='Copy '+c+' by hand.');$('#sw').append(b)}
+// the tunnel book
+const svg=(z,h)=>`<svg viewBox="0 0 800 500" style="--z:${z}">${h}</svg>`, many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const sea=(y,c)=>`<path class="sea" style="animation-delay:-${y%7}s" fill="${c}" stroke="#5A4636" stroke-width="2" d="M60 ${y}${'q25-35 50 0'.repeat(14)}V440H60Z"/>`;
+const portal=(x,c)=>`<g fill="${c}" stroke="#5A4636" stroke-width="2">${many(10,i=>`<circle cx="${x+i*(800-2*x)/9}" cy="${x-12}" r="34"/>`)}${many(7,i=>`<circle cx="${x}" cy="${x+30+i*(370-x)/6}" r="32"/><circle cx="${800-x}" cy="${x+30+i*(370-x)/6}" r="32"/>`)}</g>`;
+const cloud=(x,y)=>`<path fill="none" stroke="#8a7a68" stroke-width="3" d="M${x} ${y}h110m-95-4a14 14 0 1 1 14-12m12 12a21 21 0 1 1 21-18m8 18a12 12 0 1 1 12-10"/>`;
+const disc=(cls,inner)=>`<g class="swap ${cls}">${inner}</g>`;
+$('#tilt').innerHTML=svg(-4,`<rect x="60" y="50" width="680" height="390" style="fill:var(--sky);transition:1s"/>${cloud(150,140)}${cloud(470,200)}<path fill="#9a9488" d="M470 330q70-70 160 0zM525 300v-35h15v15h15v-30l12 20v30z"/>`)
++svg(-3,disc('sun',`<circle cx="590" cy="140" r="42" fill="#f3d67a" stroke="#e0b440" stroke-width="12" stroke-dasharray="6 8"/><path fill="none" stroke="#5A4636" stroke-width="3" d="M572 130h6m24 0h6M570 152q20 18 40 0"/>`)+disc('moon',`<path fill="#f8f1c8" d="M610 95a48 48 0 1 0 30 75a40 40 0 0 1-30-75"/><path fill="#8C9BB0" d="M565 110q30-50 80-10z"/>`))
++svg(-2,sea(330,'#BCD5D3')+sea(355,'#a9bfd6')+sea(385,'#8C9BB0'))
++svg(-1,disc('ship',`<path fill="#f8f4e8" stroke="#5A4636" stroke-width="3" d="M165 130q70 15 120 0q-15 80 15 155H160q25-80 5-155M225 110v200"/><path fill="#d9b36c" stroke="#5A4636" stroke-width="3" d="M100 300h200l70-40q-20 110-90 180H130z"/>`)+disc('chapel',`<path fill="#cbc7bc" stroke="#5A4636" stroke-width="3" d="M110 440V270q45-20 60-80q15 60 60 80v60l20-20q25-30 45-50q50 50 50 100v80z"/><path fill="#3b4a68" d="M150 340v-55q20-35 40 0v55zM280 370v-45q15-30 30 0v45z"/>`))
++svg(0,portal(120,'#BCD5D3'))+svg(1,portal(78,'#B9C4AE'))
++svg(2,`<path fill="#F4ECD8" stroke="#5A4636" stroke-width="3" fill-rule="evenodd" d="M10 5H790V460H10ZM60 440H740V90q0-40-40-40H100q-40 0-40 40Z"/><text x="400" y="38" text-anchor="middle" font-size="26" fill="#5A4636">The Pirates of Penzance</text>${many(12,i=>`<circle cx="${i<6?35:765}" cy="${100+i%6*62}" r="7" fill="#f3d67a" stroke="#5A4636"/>`)}`);
+const tilt=$('#tilt');
+$('#depth').oninput=e=>{tilt.style.setProperty('--d',e.target.value+'px');tilt.style.transform=`rotateY(${(e.target.value-14)*.45}deg)`};
+tilt.onpointermove=e=>{const r=tilt.parentNode.getBoundingClientRect();tilt.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*8}deg)`};
+tilt.onpointerleave=()=>tilt.style.transform='';
+$('#turn').onclick=e=>e.target.textContent=document.body.classList.toggle('night')?'Turn back to Act 1':'Turn the page to Act 2';
+document.addEventListener('click',e=>{if(e.target.closest('dialog'))$('#zoom').close();else if(e.target.tagName=='IMG'){$('#zoom img').src=e.target.src;$('#zoom').showModal()}});
+addEventListener('scroll',()=>$('#boat').style.transform=`translateX(${scrollY/(document.body.scrollHeight-innerHeight)*(innerWidth-40)}px)`);
+</script></body></html>
